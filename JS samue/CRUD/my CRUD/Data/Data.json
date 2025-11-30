@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "gift": "Spotify Premium",
+    "tipo": "Suscripción",
+    "tiempo": "1 mes",
+    "precio": 150,
+    "imagen": "https://i.imgur.com/spotify.png"
+  },
+  {
+    "id": 2,
+    "gift": "Netflix 3 meses",
+    "tipo": "Suscripción",
+    "tiempo": "3 meses",
+    "precio": 300,
+    "imagen": "https://i.imgur.com/netflix.png"
+  }
+]
